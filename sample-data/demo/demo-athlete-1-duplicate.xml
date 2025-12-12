@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="2024001">
+            <Description 
+              GivenName="Tiger" 
+              FamilyName="Woods" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1975-12-30" 
+              IFId="DEMO001" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

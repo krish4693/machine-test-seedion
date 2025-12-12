@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961414">
+            <Description 
+              GivenName="John" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1990-01-01" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

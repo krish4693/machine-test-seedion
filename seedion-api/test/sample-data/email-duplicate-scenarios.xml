@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Test scenarios for email-based duplicate detection -->
+<OdfBody>
+  <Competition>
+    <Result>
+      <!-- Scenario 1: Person with email for duplicate detection -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="6000001">
+            <Description 
+              GivenName="John" 
+              FamilyName="Smith" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1985-06-15" 
+              IFId="EMAIL001"
+              Email="john.smith@golf.com"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 2: Same email, different IFId (should be detected by email) -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="6000002">
+            <Description 
+              GivenName="Johnny" 
+              FamilyName="Smith" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1985-06-15" 
+              IFId="EMAIL002"
+              Email="john.smith@golf.com"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 3: Email case sensitivity test -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="6000003">
+            <Description 
+              GivenName="Jane" 
+              FamilyName="Doe" 
+              Gender="F" 
+              Organisation="CAN" 
+              BirthDate="1990-03-20" 
+              IFId="EMAIL003"
+              Email="JANE.DOE@GOLF.COM"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 4: Same email with different case (should be detected) -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="6000004">
+            <Description 
+              GivenName="Janet" 
+              FamilyName="Doe" 
+              Gender="F" 
+              Organisation="CAN" 
+              BirthDate="1990-03-20" 
+              IFId="EMAIL004"
+              Email="jane.doe@golf.com"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 5: Email with whitespace -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="6000005">
+            <Description 
+              GivenName="Bob" 
+              FamilyName="Johnson" 
+              Gender="M" 
+              Organisation="GBR" 
+              BirthDate="1988-11-10" 
+              IFId="EMAIL005"
+              Email="  bob.johnson@golf.com  "
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

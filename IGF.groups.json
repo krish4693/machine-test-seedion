@@ -1,0 +1,49 @@
+[{
+  "_id": {
+    "$oid": "6884aa884fb3247b61564ae5"
+  },
+  "group_name": "Athlete",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6884ab944fb3247b61564ae8"
+  },
+  "group_name": "Caddie",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6884aba74fb3247b61564aeb"
+  },
+  "group_name": "Board Member",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6884ac0b4fb3247b61564aee"
+  },
+  "group_name": "IGF Staff",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6884ac144fb3247b61564af1"
+  },
+  "group_name": "ITO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68aee2e044c4938b8bfdd660"
+  },
+  "group_name": "AdminCommittee",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68aee30c44c4938b8bfdd663"
+  },
+  "group_name": "IGF Guests",
+  "__v": 0
+}]

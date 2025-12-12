@@ -1,0 +1,263 @@
+{
+  "description": "Demo scenarios for duplicate detection testing and client presentation",
+  "scenarios": [
+    {
+      "id": "scenario_1",
+      "name": "IFId Priority - Same IFId, Different Names",
+      "description": "Demonstrates that IFId takes priority over other fields in duplicate detection",
+      "setup": {
+        "existing_person": {
+          "name": "Hideki",
+          "lname": "Matsuyama",
+          "gender": "Male",
+          "country_code": "JPN",
+          "date_of_birth": "1992-02-25",
+          "ifid": "13562",
+          "email": "hideki@golf.com"
+        }
+      },
+      "test_upload": {
+        "name": "Different",
+        "lname": "Name",
+        "gender": "Male",
+        "country_code": "JPN",
+        "date_of_birth": "1992-02-25",
+        "ifid": "13562",
+        "email": "different@golf.com"
+      },
+      "expected_result": "Duplicate detected by IFId",
+      "validation_requirements": ["3.4"]
+    },
+    {
+      "id": "scenario_2",
+      "name": "Email Priority - Same Email, Different IFId",
+      "description": "Demonstrates email-based duplicate detection when IFIds are different",
+      "setup": {
+        "existing_person": {
+          "name": "John",
+          "lname": "Smith",
+          "gender": "Male",
+          "country_code": "USA",
+          "date_of_birth": "1985-06-15",
+          "ifid": "EMAIL001",
+          "email": "john.smith@golf.com"
+        }
+      },
+      "test_upload": {
+        "name": "Johnny",
+        "lname": "Smith",
+        "gender": "Male",
+        "country_code": "USA",
+        "date_of_birth": "1985-06-15",
+        "ifid": "EMAIL002",
+        "email": "john.smith@golf.com"
+      },
+      "expected_result": "Duplicate detected by email",
+      "validation_requirements": ["3.2"]
+    },
+    {
+      "id": "scenario_3",
+      "name": "Composite Key - Name + LastName + IFId",
+      "description": "Demonstrates composite key duplicate detection when email is empty",
+      "setup": {
+        "existing_person": {
+          "name": "Tiger",
+          "lname": "Woods",
+          "gender": "Male",
+          "country_code": "USA",
+          "date_of_birth": "1975-12-30",
+          "ifid": "12345",
+          "email": ""
+        }
+      },
+      "test_upload": {
+        "name": "Tiger",
+        "lname": "Woods",
+        "gender": "Male",
+        "country_code": "USA",
+        "date_of_birth": "1975-12-30",
+        "ifid": "12345",
+        "email": ""
+      },
+      "expected_result": "Duplicate detected by composite key",
+      "validation_requirements": ["3.3"]
+    },
+    {
+      "id": "scenario_4",
+      "name": "Case Insensitive Email",
+      "description": "Demonstrates case-insensitive email duplicate detection",
+      "setup": {
+        "existing_person": {
+          "name": "Jane",
+          "lname": "Doe",
+          "gender": "Female",
+          "country_code": "CAN",
+          "date_of_birth": "1990-03-20",
+          "ifid": "EMAIL003",
+          "email": "jane.doe@golf.com"
+        }
+      },
+      "test_upload": {
+        "name": "Janet",
+        "lname": "Doe",
+        "gender": "Female",
+        "country_code": "CAN",
+        "date_of_birth": "1990-03-20",
+        "ifid": "EMAIL004",
+        "email": "JANE.DOE@GOLF.COM"
+      },
+      "expected_result": "Duplicate detected by email (case insensitive)",
+      "validation_requirements": ["3.2"]
+    },
+    {
+      "id": "scenario_5",
+      "name": "Whitespace Handling",
+      "description": "Demonstrates proper whitespace trimming in duplicate detection",
+      "setup": {
+        "existing_person": {
+          "name": "Bob",
+          "lname": "Johnson",
+          "gender": "Male",
+          "country_code": "GBR",
+          "date_of_birth": "1988-11-10",
+          "ifid": "EMAIL005",
+          "email": "bob.johnson@golf.com"
+        }
+      },
+      "test_upload": {
+        "name": "  Bob  ",
+        "lname": "  Johnson  ",
+        "gender": "Male",
+        "country_code": "GBR",
+        "date_of_birth": "1988-11-10",
+        "ifid": "  EMAIL005  ",
+        "email": "  bob.johnson@golf.com  "
+      },
+      "expected_result": "Duplicate detected after whitespace trimming",
+      "validation_requirements": ["3.2", "3.4"]
+    },
+    {
+      "id": "scenario_6",
+      "name": "No Duplicate - Unique Person",
+      "description": "Demonstrates successful insertion of unique person",
+      "setup": {
+        "existing_person": {
+          "name": "Existing",
+          "lname": "Player",
+          "gender": "Male",
+          "country_code": "AUS",
+          "date_of_birth": "1990-01-01",
+          "ifid": "EXIST001",
+          "email": "existing@golf.com"
+        }
+      },
+      "test_upload": {
+        "name": "Unique",
+        "lname": "Player",
+        "gender": "Female",
+        "country_code": "NZL",
+        "date_of_birth": "1995-05-15",
+        "ifid": "UNIQUE001",
+        "email": "unique@golf.com"
+      },
+      "expected_result": "No duplicate - person created successfully",
+      "validation_requirements": ["3.6", "5.1"]
+    },
+    {
+      "id": "scenario_7",
+      "name": "Special Characters",
+      "description": "Demonstrates handling of special characters in names",
+      "setup": {
+        "existing_person": {
+          "name": "José",
+          "lname": "García-López",
+          "gender": "Male",
+          "country_code": "ESP",
+          "date_of_birth": "1987-07-12",
+          "ifid": "SPECIAL001",
+          "email": "jose.garcia@golf.es"
+        }
+      },
+      "test_upload": {
+        "name": "José",
+        "lname": "García-López",
+        "gender": "Male",
+        "country_code": "ESP",
+        "date_of_birth": "1987-07-12",
+        "ifid": "SPECIAL001",
+        "email": "jose.garcia@golf.es"
+      },
+      "expected_result": "Duplicate detected with special characters",
+      "validation_requirements": ["3.4"]
+    },
+    {
+      "id": "scenario_8",
+      "name": "Priority Order Validation",
+      "description": "Demonstrates IFId priority over email when both could match different records",
+      "setup": {
+        "existing_persons": [
+          {
+            "name": "PersonA",
+            "lname": "TestA",
+            "gender": "Male",
+            "country_code": "USA",
+            "date_of_birth": "1990-01-01",
+            "ifid": "PRIORITY001",
+            "email": "persona@golf.com"
+          },
+          {
+            "name": "PersonB",
+            "lname": "TestB",
+            "gender": "Female",
+            "country_code": "CAN",
+            "date_of_birth": "1991-01-01",
+            "ifid": "PRIORITY002",
+            "email": "test@golf.com"
+          }
+        ]
+      },
+      "test_upload": {
+        "name": "TestPerson",
+        "lname": "TestLast",
+        "gender": "Male",
+        "country_code": "GBR",
+        "date_of_birth": "1992-01-01",
+        "ifid": "PRIORITY001",
+        "email": "test@golf.com"
+      },
+      "expected_result": "Duplicate detected by IFId (PersonA), not by email (PersonB)",
+      "validation_requirements": ["3.4"]
+    }
+  ],
+  "test_instructions": {
+    "setup": [
+      "1. Ensure MongoDB is running and connected",
+      "2. Seed the database with sample countries",
+      "3. Clear the persons collection before each scenario",
+      "4. Create the existing person(s) as specified in each scenario setup"
+    ],
+    "execution": [
+      "1. Upload the XML file containing the test_upload data",
+      "2. Observe the system response",
+      "3. Verify the expected_result matches the actual behavior",
+      "4. Check that the correct duplicate detection logic was applied"
+    ],
+    "validation": [
+      "1. Confirm duplicate detection follows priority order: IFId > Email > Composite Key",
+      "2. Verify case insensitivity for email matching",
+      "3. Confirm whitespace trimming works correctly",
+      "4. Validate special characters are handled properly",
+      "5. Ensure unique persons are inserted successfully"
+    ]
+  },
+  "xml_generation_notes": {
+    "description": "To create XML files for these scenarios, use the following template structure",
+    "template": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OdfBody>\n  <Competition>\n    <Result>\n      <Competitor>\n        <Composition>\n          <Athlete Code=\"{CODE}\">\n            <Description \n              GivenName=\"{name}\" \n              FamilyName=\"{lname}\" \n              Gender=\"{gender_code}\" \n              Organisation=\"{country_code}\" \n              BirthDate=\"{date_of_birth}\" \n              IFId=\"{ifid}\" \n              Email=\"{email}\"\n            />\n          </Athlete>\n        </Composition>\n      </Competitor>\n    </Result>\n  </Competition>\n</OdfBody>",
+    "notes": [
+      "Gender should be 'M' for Male, 'F' for Female in XML",
+      "Email attribute can be omitted if empty",
+      "Date format should be YYYY-MM-DD",
+      "Code can be any unique identifier for the athlete element"
+    ]
+  }
+}

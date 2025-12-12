@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961409">
+            <Description 
+              GivenName="Lydia" 
+              FamilyName="Ko" 
+              Gender="F" 
+              Organisation="NZL" 
+              BirthDate="1997-04-24" 
+              IFId="13565" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

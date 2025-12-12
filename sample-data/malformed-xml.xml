@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961406">
+            <Description 
+              GivenName="Hideki" 
+              FamilyName="Matsuyama" 
+              Gender="M" 
+              Organisation="JPN" 
+              BirthDate="1992-02-25" 
+              IFId="13562" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  <!-- Missing closing tag for Competition -->
+</OdfBody>

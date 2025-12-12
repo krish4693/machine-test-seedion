@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961417">
+            <Description 
+              GivenName="José María" 
+              FamilyName="Olazábal" 
+              Gender="M" 
+              Organisation="ESP" 
+              BirthDate="1966-02-05" 
+              IFId="13572" 
+            />
+          </Athlete>
+          <Athlete Code="1961418">
+            <Description 
+              GivenName="Søren" 
+              FamilyName="Kjeldsen" 
+              Gender="M" 
+              Organisation="DEN" 
+              BirthDate="1975-05-12" 
+              IFId="13573" 
+            />
+          </Athlete>
+          <Athlete Code="1961419">
+            <Description 
+              GivenName="Ai" 
+              FamilyName="Miyazato" 
+              Gender="F" 
+              Organisation="JPN" 
+              BirthDate="1985-06-19" 
+              IFId="13574" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

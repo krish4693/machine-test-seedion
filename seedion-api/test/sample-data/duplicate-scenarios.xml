@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Test scenarios for duplicate detection -->
+<OdfBody>
+  <Competition>
+    <Result>
+      <!-- Scenario 1: Exact duplicate by IFId (should be detected) -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961406">
+            <Description 
+              GivenName="Hideki" 
+              FamilyName="Matsuyama" 
+              Gender="M" 
+              Organisation="JPN" 
+              BirthDate="1992-02-25" 
+              IFId="13562" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 2: Same IFId, different name (should be detected by IFId priority) -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961407">
+            <Description 
+              GivenName="Different" 
+              FamilyName="Name" 
+              Gender="M" 
+              Organisation="JPN" 
+              BirthDate="1992-02-25" 
+              IFId="13562" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 3: Same name+lname+ifid composite key (should be detected) -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="2000001">
+            <Description 
+              GivenName="Tiger" 
+              FamilyName="Woods" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1975-12-30" 
+              IFId="12345" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 4: Same name+lname but different IFId (should NOT be detected as duplicate) -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="2000002">
+            <Description 
+              GivenName="Tiger" 
+              FamilyName="Woods" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1975-12-30" 
+              IFId="99999" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 5: Unique person (should NOT be detected as duplicate) -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="3000001">
+            <Description 
+              GivenName="Rory" 
+              FamilyName="McIlroy" 
+              Gender="M" 
+              Organisation="IRL" 
+              BirthDate="1989-05-04" 
+              IFId="54321" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 6: Case sensitivity test - same data with different case -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="4000001">
+            <Description 
+              GivenName="lydia" 
+              FamilyName="ko" 
+              Gender="F" 
+              Organisation="NZL" 
+              BirthDate="1997-04-24" 
+              IFId="98765" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 7: Whitespace handling test -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="5000001">
+            <Description 
+              GivenName="  Hideki  " 
+              FamilyName="  Matsuyama  " 
+              Gender="M" 
+              Organisation="JPN" 
+              BirthDate="1992-02-25" 
+              IFId="  13562  " 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

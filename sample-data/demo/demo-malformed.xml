@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="2024005">
+            <Description 
+              GivenName="Test" 
+              FamilyName="Error" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1990-01-01" 
+              IFId="DEMO005" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  <!-- Missing closing Competition tag to demonstrate error handling -->
+</OdfBody>

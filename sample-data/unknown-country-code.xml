@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961416">
+            <Description 
+              GivenName="Unknown" 
+              FamilyName="Player" 
+              Gender="M" 
+              Organisation="XYZ" 
+              BirthDate="1990-01-01" 
+              IFId="13571" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961410">
+            <Description 
+              GivenName="Jon" 
+              FamilyName="Rahm" 
+              Gender="M" 
+              Organisation="ESP" 
+              BirthDate="1994-11-10" 
+              IFId="13566" 
+            />
+          </Athlete>
+          <Athlete Code="1961411">
+            <Description 
+              GivenName="Dustin" 
+              FamilyName="Johnson" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1984-06-22" 
+              IFId="13567" 
+            />
+          </Athlete>
+          <Athlete Code="1961412">
+            <Description 
+              GivenName="Tommy" 
+              FamilyName="Fleetwood" 
+              Gender="M" 
+              Organisation="GBR" 
+              BirthDate="1991-01-19" 
+              IFId="13568" 
+            />
+          </Athlete>
+          <Athlete Code="1961413">
+            <Description 
+              GivenName="Adam" 
+              FamilyName="Scott" 
+              Gender="M" 
+              Organisation="AUS" 
+              BirthDate="1980-07-16" 
+              IFId="13569" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961421">
+            <Description 
+              GivenName="Player" 
+              FamilyName="One" 
+              Gender="M" 
+              Organisation="USA" 
+              BirthDate="1990-01-01" 
+              IFId="13576" 
+            />
+          </Athlete>
+          <Athlete Code="1961422">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Two" 
+              Gender="F" 
+              Organisation="CAN" 
+              BirthDate="1991-02-02" 
+              IFId="13577" 
+            />
+          </Athlete>
+          <Athlete Code="1961423">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Three" 
+              Gender="M" 
+              Organisation="GBR" 
+              BirthDate="1992-03-03" 
+              IFId="13578" 
+            />
+          </Athlete>
+          <Athlete Code="1961424">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Four" 
+              Gender="F" 
+              Organisation="AUS" 
+              BirthDate="1993-04-04" 
+              IFId="13579" 
+            />
+          </Athlete>
+          <Athlete Code="1961425">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Five" 
+              Gender="M" 
+              Organisation="JPN" 
+              BirthDate="1994-05-05" 
+              IFId="13580" 
+            />
+          </Athlete>
+          <Athlete Code="1961426">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Six" 
+              Gender="F" 
+              Organisation="KOR" 
+              BirthDate="1995-06-06" 
+              IFId="13581" 
+            />
+          </Athlete>
+          <Athlete Code="1961427">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Seven" 
+              Gender="M" 
+              Organisation="ESP" 
+              BirthDate="1996-07-07" 
+              IFId="13582" 
+            />
+          </Athlete>
+          <Athlete Code="1961428">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Eight" 
+              Gender="F" 
+              Organisation="FRA" 
+              BirthDate="1997-08-08" 
+              IFId="13583" 
+            />
+          </Athlete>
+          <Athlete Code="1961429">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Nine" 
+              Gender="M" 
+              Organisation="ITA" 
+              BirthDate="1998-09-09" 
+              IFId="13584" 
+            />
+          </Athlete>
+          <Athlete Code="1961430">
+            <Description 
+              GivenName="Player" 
+              FamilyName="Ten" 
+              Gender="F" 
+              Organisation="GER" 
+              BirthDate="1999-10-10" 
+              IFId="13585" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

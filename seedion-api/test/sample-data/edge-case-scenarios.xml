@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Edge case scenarios for duplicate detection testing -->
+<OdfBody>
+  <Competition>
+    <Result>
+      <!-- Scenario 1: Empty email field -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="7000001">
+            <Description 
+              GivenName="NoEmail" 
+              FamilyName="Person" 
+              Gender="M" 
+              Organisation="AUS" 
+              BirthDate="1995-01-01" 
+              IFId="NOEMAIL001"
+              Email=""
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 2: Missing email attribute entirely -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="7000002">
+            <Description 
+              GivenName="MissingEmail" 
+              FamilyName="Person" 
+              Gender="F" 
+              Organisation="AUS" 
+              BirthDate="1995-01-01" 
+              IFId="NOEMAIL002"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 3: Special characters in names -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="7000003">
+            <Description 
+              GivenName="José" 
+              FamilyName="García-López" 
+              Gender="M" 
+              Organisation="ESP" 
+              BirthDate="1987-07-12" 
+              IFId="SPECIAL001"
+              Email="jose.garcia@golf.es"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 4: Very long names -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="7000004">
+            <Description 
+              GivenName="VeryLongFirstNameThatExceedsNormalLength" 
+              FamilyName="VeryLongLastNameThatAlsoExceedsNormalLength" 
+              Gender="F" 
+              Organisation="GER" 
+              BirthDate="1992-12-25" 
+              IFId="LONGNAME001"
+              Email="very.long.name@golf.de"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 5: Numeric characters in names -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="7000005">
+            <Description 
+              GivenName="Player1" 
+              FamilyName="Test2" 
+              Gender="M" 
+              Organisation="FRA" 
+              BirthDate="1990-05-15" 
+              IFId="NUMERIC001"
+              Email="player1.test2@golf.fr"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 6: Single character names -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="7000006">
+            <Description 
+              GivenName="A" 
+              FamilyName="B" 
+              Gender="F" 
+              Organisation="CHN" 
+              BirthDate="1993-08-08" 
+              IFId="SINGLE001"
+              Email="a.b@golf.cn"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+      
+      <!-- Scenario 7: IFId with special characters -->
+      <Competitor>
+        <Composition>
+          <Athlete Code="7000007">
+            <Description 
+              GivenName="Special" 
+              FamilyName="IFId" 
+              Gender="M" 
+              Organisation="ITA" 
+              BirthDate="1991-04-30" 
+              IFId="SPEC-001_TEST"
+              Email="special.ifid@golf.it"
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

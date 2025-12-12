@@ -1,0 +1,17 @@
+{
+  "name": "test-seedion",
+  "version": "1.0.0",
+  "description": "A professional MERN stack application for uploading XML files containing Olympic golf tournament athlete data, parsing the content, checking for duplicates, and managing database records with user confirmation workflows.",
+  "main": "integration-test-demo.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "form-data": "^4.0.5"
+  }
+}

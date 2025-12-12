@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="2024002">
+            <Description 
+              GivenName="Rory" 
+              FamilyName="McIlroy" 
+              Gender="M" 
+              Organisation="IRL" 
+              BirthDate="1989-05-04" 
+              IFId="DEMO002" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="2024003">
+            <Description 
+              GivenName="Nelly" 
+              FamilyName="Korda" 
+              Gender="F" 
+              Organisation="USA" 
+              BirthDate="1998-07-28" 
+              IFId="DEMO003" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="2024004">
+            <Description 
+              GivenName="Hideki" 
+              FamilyName="Matsuyama" 
+              Gender="M" 
+              Organisation="JPN" 
+              BirthDate="1992-02-25" 
+              IFId="DEMO004" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

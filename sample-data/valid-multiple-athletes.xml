@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OdfBody>
+  <Competition>
+    <Result>
+      <Competitor>
+        <Composition>
+          <Athlete Code="1961406">
+            <Description 
+              GivenName="Hideki" 
+              FamilyName="Matsuyama" 
+              Gender="M" 
+              Organisation="JPN" 
+              BirthDate="1992-02-25" 
+              IFId="13562" 
+            />
+          </Athlete>
+          <Athlete Code="1961407">
+            <Description 
+              GivenName="Rory" 
+              FamilyName="McIlroy" 
+              Gender="M" 
+              Organisation="IRL" 
+              BirthDate="1989-05-04" 
+              IFId="13563" 
+            />
+          </Athlete>
+          <Athlete Code="1961408">
+            <Description 
+              GivenName="Nelly" 
+              FamilyName="Korda" 
+              Gender="F" 
+              Organisation="USA" 
+              BirthDate="1998-07-28" 
+              IFId="13564" 
+            />
+          </Athlete>
+        </Composition>
+      </Competitor>
+    </Result>
+  </Competition>
+</OdfBody>

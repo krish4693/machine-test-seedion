@@ -1,0 +1,184 @@
+[{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134d5"
+  },
+  "role_name": "President",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134d6"
+  },
+  "role_name": "Secretary General",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134d7"
+  },
+  "role_name": "Executive Director",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134d8"
+  },
+  "role_name": "Athlete",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134d9"
+  },
+  "role_name": "Member",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134da"
+  },
+  "role_name": "Assistant",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134db"
+  },
+  "role_name": "Caddie",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134dc"
+  },
+  "role_name": "Other",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134dd"
+  },
+  "role_name": "Chair",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134de"
+  },
+  "role_name": "Participant",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134df"
+  },
+  "role_name": "CEO",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e0"
+  },
+  "role_name": "Chief Medical Officer",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e1"
+  },
+  "role_name": "Director General",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e2"
+  },
+  "role_name": "External Consultant",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e3"
+  },
+  "role_name": "Tournament Director",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e4"
+  },
+  "role_name": "Staff",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e5"
+  },
+  "role_name": "Supplier",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e6"
+  },
+  "role_name": "Referee",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e7"
+  },
+  "role_name": "Technical Official",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e8"
+  },
+  "role_name": "Board Member",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134e9"
+  },
+  "role_name": "Director",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134ea"
+  },
+  "role_name": "Joint Chairperson",
+  "role_type": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "674dff5a5d9d664a1f6134eb"
+  },
+  "role_name": "IGF Women's Chair",
+  "role_type": "",
+  "__v": 0
+}]
