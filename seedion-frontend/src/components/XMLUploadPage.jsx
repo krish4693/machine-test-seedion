@@ -17,7 +17,7 @@ const XMLUploadPage = () => {
   const handleFileSelect = (file) => {
     setSelectedFile(file)
     setUploadStatus(null)
-    setValidationError(null) // Clear any previous validation errors
+    setValidationError(null) 
   }
 
   const handleValidationError = (errorMessage) => {

@@ -158,7 +158,7 @@ cp .env.example .env
 ```env
 # Backend Configuration
 PORT=8080
-MONGODB_URI=mongodb+srv://username:password@cluster0.xxxxx.mongodb.net/xml_uploader_db?retryWrites=true&w=majority
+MONGODB_URI=your-mongodb-atlas-connection-string
 NODE_ENV=development
 MAX_FILE_SIZE=10485760
 UPLOAD_TIMEOUT=30000
@@ -631,7 +631,7 @@ DEBUG=xml-uploader:*
 # Production .env
 NODE_ENV=production
 PORT=8080
-MONGODB_URI=mongodb+srv://prod-user:secure-password@prod-cluster.mongodb.net/xml_uploader_prod
+MONGODB_URI=your-production-mongodb-connection-string
 MAX_FILE_SIZE=10485760
 UPLOAD_TIMEOUT=30000
 VITE_API_URL=https://your-api-domain.com/api
