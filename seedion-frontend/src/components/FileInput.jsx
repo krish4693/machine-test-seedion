@@ -1,7 +1,7 @@
 // FileInput component for XML file selection
 import { useRef, useImperativeHandle, forwardRef } from 'react'
 
-const FileInput = forwardRef(({ onFileSelect, disabled, accept = ".xml,.json,.txt", onValidationError }, ref) => {
+const FileInput = forwardRef(({ onFileSelect, disabled, accept = ".xml,.json,.txt,.png", onValidationError }, ref) => {
   const fileInputRef = useRef(null)
 
   // Expose reset method to parent component
