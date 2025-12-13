@@ -15,11 +15,11 @@ const api = axios.create({
 if (import.meta.env.DEV) {
   api.interceptors.request.use(
     (config) => {
-      console.log(`🚀 API Request: ${config.method?.toUpperCase()} ${config.url}`)
+      console.log(` API Request: ${config.method?.toUpperCase()} ${config.url}`)
       return config
     },
     (error) => {
-      console.error('❌ API Request Error:', error)
+      console.error(' API Request Error:', error)
       return Promise.reject(error)
     }
   )
@@ -29,13 +29,13 @@ if (import.meta.env.DEV) {
 api.interceptors.response.use(
   (response) => {
     if (import.meta.env.DEV) {
-      console.log(`✅ API Response: ${response.status} ${response.config.url}`)
+      console.log(`API Response: ${response.status} ${response.config.url}`)
     }
     return response
   },
   (error) => {
     if (import.meta.env.DEV) {
-      console.error(`❌ API Error: ${error.response?.status || 'Network'} ${error.config?.url}`)
+      console.error(`API Error: ${error.response?.status || 'Network'} ${error.config?.url}`)
     }
     
     // Handle network errors
@@ -96,7 +96,7 @@ export const uploadXML = async (file) => {
       onUploadProgress: (progressEvent) => {
         if (import.meta.env.DEV && progressEvent.total) {
           const percentCompleted = Math.round((progressEvent.loaded * 100) / progressEvent.total)
-          console.log(`📤 Upload Progress: ${percentCompleted}%`)
+          console.log(`Upload Progress: ${percentCompleted}%`)
         }
       }
     })
